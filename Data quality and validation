@@ -1,0 +1,77 @@
+1. Define Data Quality in the context of ETL pipelines. Why is it more than just data cleaning?
+
+Data quality in ETL means how accurate, complete, consistent, valid, and reliable the data is throughout the pipeline.
+
+It is more than just data cleaning because:
+
+Cleaning only fixes errors after they appear
+
+Data quality ensures correctness before and during processing
+
+It includes validation, standardization, deduplication, and business rule checks
+
+Good data quality ensures trusted analytics and decisions.
+
+2. Explain why poor data quality leads to misleading dashboards and incorrect decisions.
+
+Poor data quality can cause:
+
+Incorrect totals due to duplicate records
+
+Wrong trends because of missing or invalid values
+
+Misleading KPIs that management relies on
+
+When dashboards are built on bad data, decisions based on them are also wrong, which can lead to financial and operational losses.
+
+3. What is duplicate data? Explain three causes in ETL pipelines.
+
+Duplicate data means the same business record appears more than once in the system.
+
+Three common causes in ETL:
+
+Same data loaded multiple times due to job reruns
+
+Multiple source systems sending the same records
+
+Missing or incorrect primary/business keys
+
+4. Differentiate between exact, partial, and fuzzy duplicates
+
+Exact duplicates All fields are exactly the same
+
+Example: Same customer transaction repeated
+
+Partial duplicates Some fields match, others differ slightly
+
+Example: Same customer and product, different city spelling
+
+Fuzzy duplicates Data looks similar but not identical
+
+Example: “Rahul Mehta” vs “R. Mehta”
+
+5. Why should data validation be performed during transformation rather than after loading?
+
+Validation during transformation:
+
+Stops bad data before it reaches target tables
+
+Saves time and reprocessing effort
+
+Keeps the data warehouse clean
+
+Fixing errors after loading is costly and risky.
+
+6. Explain how business rules help in validating data accuracy. Give an example.
+
+Business rules define what data is allowed or expected.
+
+Example:
+
+Quantity must be greater than 0
+
+Transaction amount cannot be NULL
+
+Customer_ID must exist in master table
+
+These rules ensure data makes business sense, not just technical sense.
